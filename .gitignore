@@ -1,14 +1,16 @@
-# Python
+# Python bytecode
 __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
 .Python
+
+# Build / packaging
 *.egg-info/
 dist/
 build/
 
-# Jupyter
+# Jupyter checkpoints
 .ipynb_checkpoints/
 
 # Virtual environments
@@ -17,11 +19,9 @@ venv/
 env/
 ENV/
 
-# Airflow runtime
+# Airflow runtime logs
 logs/
-data/
 airflow.db
-airflow.cfg
 
 # Credentials & secrets
 .env
